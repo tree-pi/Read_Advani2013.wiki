@@ -8,9 +8,9 @@ SK model of spin glass
 
 ##what features to study?
 + probability of system state distribution: P(*s*)
-Under equilibrium, Gibbs distribution. 
+    Under equilibrium, Gibbs distribution. 
     Why do we wanna study equilibrium states at all?  [Is that comparable with neuron network?](https://github.com/tree-pi/Read_Advani2013/wiki/What-is-the-neuroscience-analogy-of-this-model(SK-model-of-spin-glass)%3F) 
 
-=>*lower energy, higher probability*
+    =>*lower energy, higher probability*
 + What are those high probability/low energy state *s*, exactly?
 
