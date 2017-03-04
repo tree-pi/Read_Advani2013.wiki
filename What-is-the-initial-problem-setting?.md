@@ -12,7 +12,7 @@ SK model of spin glass
     Under equilibrium, Gibbs distribution. 
     =>*lower energy, higher probability*
 
-    `Why do we wanna study equilibrium states at all?`  [Is that comparable with neuron network?](https://github.com/tree-pi/Read_Advani2013/wiki/What-is-the-neuroscience-analogy-of-this-model(SK-model-of-spin-glass)%3F) 
+    Why do we wanna study equilibrium states at all?  [Is that comparable with neuron network?](https://github.com/tree-pi/Read_Advani2013/wiki/What-is-the-neuroscience-analogy-of-this-model(SK-model-of-spin-glass)%3F) 
 
 + What are those high probability/low energy state *s*, exactly?
 
