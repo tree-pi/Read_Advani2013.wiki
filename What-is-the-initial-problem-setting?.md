@@ -19,8 +19,8 @@ SK model of spin glass
 
 + How "sparse" those valleys are?
     By calculating the states overlapping level q; more precisely, it's distribution P(q) given a J. 
-  ` *Why is q probabilistic?* 
-    Note q is "overlap between two activity patterns", and activity patterns are not single *s*, but a series of s that can evolve. And activity patterns different from each other mainly by their probability of belonging to one valley or another -- this is the main probabilistic part. Whereas the shape of valleys is determined by J, not a random thing(thus q_ab) is not probabilistic.`
+    >*Why is q probabilistic?* 
+    `Note q is "overlap between two activity patterns", and activity patterns are not single *s*, but a series of s that can evolve. And activity patterns different from each other mainly by their probability of belonging to one valley or another -- this is the main probabilistic part. Whereas the shape of valleys is determined by J, not a random thing(thus q_ab) is not probabilistic.`
 
 
 # Related questions
