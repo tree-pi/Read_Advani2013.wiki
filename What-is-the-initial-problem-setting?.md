@@ -29,6 +29,6 @@ SK model of spin glass
 # Related questions
 ## Sub-questions
 + [Why do we study SK model? Is that comparable with neuron network at all?](https://github.com/tree-pi/Read_Advani2013/wiki/What-is-the-neuroscience-analogy-of-this-model(SK-model-of-spin-glass)%3F) 
-+ [Are we assuming equilibrium here? Is that a necessary assumption? Is that a useful assumption in neuroscience?]()
-+ [Why do we wanna study overlapping distribution? How does that relate with experimental measurements in neural system?]()
+    + [Are we assuming equilibrium here? Is that a necessary assumption? Is that a useful assumption in neuroscience?]()
+    + [Why do we wanna study overlapping distribution? How does that relate with experimental measurements in neural system?]()
 + [How could you think of looking at(defining) "overlapping" of two activity patterns?]()
