@@ -12,7 +12,16 @@ SK model of spin glass
     Under equilibrium, Gibbs distribution. 
     =>*lower energy, higher probability*
 
+    Furthermore, the landscape can be depicted as multiple lumps of local minimum
+
 + What are those high probability/low energy state *s*, exactly?
+    Exact form of *s* depends on exact form of J(connectivity matrix). We would rather learn more general properties independent of J. Like, configuration of valleys(clusters of low energy states).
+
++ How "sparse" those valleys are?
+    By calculating the states overlapping level q; more precisely, it's distribution P(q) given a J. 
+  ` *Why is q probabilistic?* 
+    Note q is "overlap between two activity patterns", and activity patterns are not single *s*, but a series of s that can evolve. And activity patterns different from each other mainly by their probability of belonging to one valley or another -- this is the main probabilistic part. Whereas the shape of valleys is determined by J, not a random thing(thus q_ab) is not probabilistic.`
+
 
 # Related questions
 ## Sub-questions
