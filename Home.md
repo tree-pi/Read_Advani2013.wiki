@@ -1,1 +1,3 @@
-Welcome to the Read_Advani2013 wiki!
+Welcome! These are questions that the learner want to answer throughout their reading of this Advani 2013 paper.
+
+This is an unstructured project because the initial learner is not familiar with this area of research. Thus the goal of reading is being able to better understand the logic of authors, i.e. how researchers in this field raise question. Therefore, this page contains 2 question networks: one from [learners' perspective]() and one from paper authors'.
